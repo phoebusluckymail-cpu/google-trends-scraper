@@ -1,0 +1,24 @@
+# 凭证与本地数据（永远不要提交）
+.env
+.env.*
+*.token
+*.pem
+*.key
+secrets/
+data/
+outputs/
+raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+package-lock.json
+
+# 系统
+.DS_Store
+Thumbs.db
